@@ -1,0 +1,7 @@
+{
+  "name": "ArchiTour - AI Landmark Guide",
+  "description": "A high-end photo tourism app that uses Gemini to identify landmarks, fetch real-time history via Google Search, and provide immersive narrated audio guides.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
